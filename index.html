@@ -1,0 +1,112 @@
+# NBA-
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NBA 2026 奪冠預測</title>
+    <style>
+        body {
+            font-family: 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+            background-color: #1a1a1a;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #f5af19;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1000px;
+            margin-top: 30px;
+        }
+
+        .team-card {
+            background: #2d2d2d;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+            border-color: #f5af19;
+        }
+
+        .logo-container {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .team-logo {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            /* 確保圖片加載失敗時不會顯示醜陋的破碎圖標 */
+            font-size: 12px;
+            color: #666;
+        }
+
+        .team-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>2026 NBA 賽季：最後四強預測</h1>
+    <p>以下是目前最有潛力爭奪冠軍的四支球隊：</p>
+
+    <div class="container">
+        <!-- 隊伍 1 -->
+        <div class="team-card">
+            <div class="logo-container">
+                <img src="https://a.espncdn.com/i/teamlogos/nba/500/bos.png" alt="Celtics Logo" class="team-logo">
+            </div>
+            <div class="team-name">波士頓塞爾提克</div>
+        </div>
+
+        <!-- 隊伍 2 -->
+        <div class="team-card">
+            <div class="logo-container">
+                <img src="https://a.espncdn.com/i/teamlogos/nba/500/lal.png" alt="Lakers Logo" class="team-logo">
+            </div>
+            <div class="team-name">洛杉磯湖人</div>
+        </div>
+
+        <!-- 隊伍 3 -->
+        <div class="team-card">
+            <div class="logo-container">
+                <img src="https://a.espncdn.com/i/teamlogos/nba/500/gs.png" alt="Warriors Logo" class="team-logo">
+            </div>
+            <div class="team-name">金州勇士</div>
+        </div>
+
+        <!-- 隊伍 4 -->
+        <div class="team-card">
+            <div class="logo-container">
+                <img src="https://a.espncdn.com/i/teamlogos/nba/500/dal.png" alt="Mavericks Logo" class="team-logo">
+            </div>
+            <div class="team-name">達拉斯獨行俠</div>
+        </div>
+    </div>
+
+</body>
+</html>
